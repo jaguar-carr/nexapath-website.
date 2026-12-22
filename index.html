@@ -79,40 +79,4 @@ nav a{padding:12px 0;border-bottom:1px solid #cfe6ee}
 <section class="center">
   <h2>Play &amp; Trade</h2>
   <p>Games and trading can lose you money. Only use what you can afford to lose.</p>
-  <a class="btn" href="#">See options</a>
-</section>
-
-<section class="center">
-  <h2>Invite friends</h2>
-  <p>Share EARNHUB with friends who may enjoy it.</p>
-  <button class="btn" id="share">Share this page</button>
-</section>
-
-<section class="center">
-  <h2>Rewards</h2>
-  <p>Rewards depend on the partner platform’s rules and are not guaranteed.</p>
-  <a class="btn" href="#">Register now</a>
-</section>
-</main>
-
-<footer>
-  <p><b>EARNHUB</b></p>
-  <p>We may earn a commission when you register through our links.</p>
-</footer>
-
-<script>
-const REGISTER_LINK = "https://earnpay.co.ke/auth/register?ref=07E892A2";
-document.querySelectorAll("a").forEach(a => a.href = REGISTER_LINK);
-
-const nav = document.querySelector("nav");
-document.querySelector(".menu-toggle").onclick = () => nav.classList.toggle("active");
-
-document.getElementById("share").onclick = async e => {
-  try {
-    if (navigator.share) await navigator.share({ title: "EARNHUB", url: location.href });
-    else { await navigator.clipboard.writeText(location.href); e.target.textContent = "Link copied"; }
-  } catch (err) {}
-};
-</script>
-</body>
-</html>
+  <a class="btn" href="#">See option
